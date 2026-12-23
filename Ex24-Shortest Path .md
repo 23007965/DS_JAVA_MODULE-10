@@ -20,7 +20,7 @@ The number of reachable attractions from the same starting point using Breadth-F
 ## Program:
 ```
 Program to to count the number of digits in an integer
-Developed by: P PARTIBAN
+Developed by: P PARTHIBAN
 RegisterNumber:  212223230145
 ```
 ```java
